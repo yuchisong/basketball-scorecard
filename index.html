@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Basketball Scoreboard</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <main class="board" role="application" aria-label="Basketball scoreboard">
+    <!-- HOME -->
+    <section class="team" aria-labelledby="home-label">
+      <h1 id="home-label" class="team__label">HOME</h1>
+      <div class="scorebox" aria-live="polite" aria-atomic="true">
+        <span id="homeScore" class="score" data-team="home">0</span>
+      </div>
+      <div class="controls" aria-label="Home scoring controls">
+        <button class="btn btn-add" data-team="home" data-points="1" aria-label="Home +1">+1</button>
+        <button class="btn btn-add" data-team="home" data-points="2" aria-label="Home +2">+2</button>
+        <button class="btn btn-add" data-team="home" data-points="3" aria-label="Home +3">+3</button>
+      </div>
+    </section>
+
+    <!-- GUEST -->
+    <section class="team" aria-labelledby="guest-label">
+      <h1 id="guest-label" class="team__label">GUEST</h1>
+      <div class="scorebox" aria-live="polite" aria-atomic="true">
+        <span id="guestScore" class="score" data-team="guest">0</span>
+      </div>
+      <div class="controls" aria-label="Guest scoring controls">
+        <button class="btn btn-add" data-team="guest" data-points="1" aria-label="Guest +1">+1</button>
+        <button class="btn btn-add" data-team="guest" data-points="2" aria-label="Guest +2">+2</button>
+        <button class="btn btn-add" data-team="guest" data-points="3" aria-label="Guest +3">+3</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <button id="resetBtn" class="btn btn-reset" aria-label="Reset scores">Reset</button>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
